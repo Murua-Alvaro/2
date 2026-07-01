@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Mapa electoral por sección - Mazatlán 2024</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mapa electoral interactivo por sección para Mazatlán 2024." />
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #101828;
+      --muted: #667085;
+      --line: #d0d5dd;
+      --dark: #111827;
+      --morena: #8b1e3f;
+      --fuerza: #1d4ed8;
+      --otros: #6b7280;
+      --empate: #ca8a04;
+      --nodata: #cbd5e1;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .topbar {
+      background: linear-gradient(135deg, #111827 0%, #1f2937 55%, #334155 100%);
+      color: white;
+      padding: 18px 22px;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+
+    .topbar-inner {
+      max-width: 1380px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .title-block h1 {
+      margin: 0 0 6px;
+      font-size: 25px;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .title-block p {
+      margin: 0;
+      color: #d1d5db;
+      font-size: 14px;
+      line-height: 1.45;
+      max-width: 840px;
+    }
+
+    .source-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid rgba(255,255,255,.25);
+      background: rgba(255,255,255,.08);
+      color: white;
+      border-radius: 999px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .layout {
+      max-width: 1380px;
+      margin: 18px auto 26px;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid #e5e7eb;
+      border-radius: 18px;
+      box-shadow: 0 8px 26px rgba(16,24,40,.06);
+      padding: 16px;
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .kpi {
+      border: 1px solid #e5e7eb;
+      background: #f8fafc;
+      border-radius: 14px;
+      padding: 12px;
+      min-height: 78px;
+    }
+
+    .kpi .value {
+      display: block;
+      font-size: 21px;
+      font-weight: 800;
+      color: #111827;
+      margin-bottom: 3px;
+      letter-spacing: -0.03em;
+    }
+
+    .kpi .label {
+      display: block;
+      font-size: 12px;
+      color: #667085;
+      line-height: 1.25;
+    }
+
+    label {
+      display: block;
+      font-weight: 800;
+      font-size: 13px;
+      color: #344054;
+      margin: 12px 0 7px;
+    }
+
+    select, input {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: white;
+      color: #101828;
+      font-size: 14px;
+      outline: none;
+    }
+
+    select:focus, input:focus {
+      border-color: #94a3b8;
+      box-shadow: 0 0 0 4px rgba(148,163,184,.18);
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    button {
+      appearance: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 13px;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 13px;
+      background: #111827;
+      color: white;
+    }
+
+    button.secondary {
+      color: #111827;
+      background: #e5e7eb;
+    }
+
+    button.ghost {
+      color: #344054;
+      background: transparent;
+      border: 1px solid #d0d5dd;
+    }
+
+    .map-wrap {
+      background: white;
+      border: 1px solid #d0d5dd;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 12px 30px rgba(16,24,40,.08);
+      min-height: 790px;
+      position: relative;
+    }
+
+    #map {
+      width: 100%;
+      height: 790px;
+      z-index: 1;
+    }
+
+    .map-note {
+      display: none;
+      position: absolute;
+      inset: 18px;
+      z-index: 20;
+      background: rgba(255,255,255,.96);
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 18px;
+      overflow: auto;
+      box-shadow: 0 18px 50px rgba(15,23,42,.18);
+    }
+
+    .map-note h2 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .map-note p, .map-note li {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #475467;
+    }
+
+    .map-note code {
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 2px 5px;
+      color: #111827;
+    }
+
+    .legend {
+      background: white;
+      padding: 12px 14px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(15,23,42,.18);
+      border: 1px solid rgba(15,23,42,.08);
+      font-size: 12px;
+      line-height: 1.55;
+      min-width: 210px;
+    }
+
+    .legend-title {
+      font-weight: 900;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+
+    .legend-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 4px 0;
+      color: #344054;
+    }
+
+    .swatch {
+      width: 13px;
+      height: 13px;
+      border-radius: 4px;
+      border: 1px solid rgba(15,23,42,.18);
+      display: inline-block;
+      flex: 0 0 13px;
+    }
+
+    .popup {
+      min-width: 260px;
+      max-width: 320px;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .popup h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: #111827;
+    }
+
+    .pill {
+      display: inline-block;
+      border-radius: 999px;
+      padding: 4px 8px;
+      font-weight: 800;
+      color: white;
+      font-size: 11px;
+      margin-bottom: 8px;
+    }
+
+    .popup-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid #eef2f7;
+      padding: 5px 0;
+    }
+
+    .popup-row span:first-child {
+      color: #667085;
+    }
+
+    .popup-row span:last-child {
+      color: #111827;
+      font-weight: 700;
+      text-align: right;
+    }
+
+    .section-detail {
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .section-detail .big {
+      font-size: 18px;
+      font-weight: 900;
+      color: #111827;
+      margin-bottom: 3px;
+    }
+
+    .bar-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .bar-label {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: #475467;
+      margin-bottom: 3px;
+    }
+
+    .bar-track {
+      height: 9px;
+      background: #edf2f7;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: #111827;
+    }
+
+    .table-card {
+      max-height: 440px;
+      overflow: auto;
+      padding: 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+
+    th {
+      position: sticky;
+      top: 0;
+      background: #f8fafc;
+      color: #344054;
+      text-align: left;
+      border-bottom: 1px solid #e5e7eb;
+      padding: 10px 8px;
+      z-index: 1;
+    }
+
+    td {
+      border-bottom: 1px solid #eef2f7;
+      padding: 9px 8px;
+      color: #475467;
+      vertical-align: top;
+    }
+
+    td strong { color: #111827; }
+
+    .status {
+      font-size: 12px;
+      color: #667085;
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 1050px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .map-wrap {
+        min-height: 680px;
+      }
+
+      #map {
+        height: 680px;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .kpi-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar {
+        padding: 16px;
+      }
+
+      .layout {
+        padding: 0 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="title-block">
+        <h1>Mapa electoral por sección — Mazatlán 2024</h1>
+        <p>
+          Cruce territorial entre polígonos seccionales y resultados electorales por sección.
+          El color del mapa puede cambiar entre ganador, participación, margen y competitividad.
+        </p>
+      </div>
+      <div class="source-badge">GitHub Pages · Leaflet · Datos por sección</div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="card">
+        <h2>Resumen municipal</h2>
+        <div class="kpi-grid">
+          <div class="kpi"><span class="value" id="kpiSecciones">-</span><span class="label">Secciones en base electoral</span></div>
+          <div class="kpi"><span class="value" id="kpiLista">-</span><span class="label">Lista nominal 2024</span></div>
+          <div class="kpi"><span class="value" id="kpiVotos">-</span><span class="label">Votos registrados</span></div>
+          <div class="kpi"><span class="value" id="kpiPart">-</span><span class="label">Participación ponderada</span></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Filtros y lectura</h2>
+
+        <label for="metricSelect">Color del mapa</label>
+        <select id="metricSelect">
+          <option value="ganador_bloque">Ganador por bloque</option>
+          <option value="ganador_binario">Fuerza vs. No Fuerza</option>
+          <option value="partido">Partido ganador individual</option>
+          <option value="participacion">Participación electoral</option>
+          <option value="margen">Margen de victoria</option>
+          <option value="competitividad">Competitividad</option>
+        </select>
+
+        <label for="blockFilter">Filtrar ganador</label>
+        <select id="blockFilter">
+          <option value="">Todos</option>
+          <option value="Morena-PVEM">Morena-PVEM</option>
+          <option value="Fuerza y Corazón (PAN-PRI-PRD-PAS)">Fuerza y Corazón</option>
+          <option value="No Fuerza / Morena y otros">No Fuerza / Morena y otros</option>
+          <option value="Empate">Empate</option>
+        </select>
+
+        <label for="districtSelect">Distrito local</label>
+        <select id="districtSelect">
+          <option value="">Todos los distritos</option>
+        </select>
+
+        <label for="sectionInput">Buscar sección</label>
+        <input id="sectionInput" inputmode="numeric" placeholder="Ejemplo: 2691" />
+
+        <div class="actions">
+          <button id="searchBtn">Buscar</button>
+          <button id="resetBtn" class="secondary">Limpiar</button>
+          <button id="fitBtn" class="ghost">Ver todo</button>
+        </div>
+
+        <div class="status" id="statusText">Cargando mapa y datos electorales...</div>
+      </section>
+
+      <section class="card">
+        <h2>Sección seleccionada</h2>
+        <div id="sectionDetail" class="section-detail">
+          <p>Selecciona una sección en el mapa o usa el buscador.</p>
+        </div>
+      </section>
+
+      <section class="card table-card">
+        <table>
+          <thead>
+            <tr>
+              <th>Sección</th>
+              <th>Ganador</th>
+              <th>Part.</th>
+              <th>Margen</th>
+            </tr>
+          </thead>
+          <tbody id="sectionTable"></tbody>
+        </table>
+      </section>
+    </aside>
+
+    <section class="map-wrap">
+      <div id="map"></div>
+
+      <div class="map-note" id="mapNote">
+        <h2>Falta el archivo de polígonos seccionales</h2>
+        <p>
+          Los datos electorales ya cargaron, pero para pintar el mapa necesitas subir al mismo repositorio
+          el GeoJSON de secciones con este nombre:
+        </p>
+        <p><code>mazatlan_secciones_5pct_wgs84.geojson</code></p>
+        <p>
+          Es el mismo archivo que usaba el mapa anterior. Este sitio cruza cada polígono mediante
+          <code>properties.seccion</code> contra <code>electoral_mazatlan_2024.json</code>.
+        </p>
+        <ol>
+          <li>Sube este <code>index.html</code> al repositorio.</li>
+          <li>Sube <code>electoral_mazatlan_2024.json</code>.</li>
+          <li>Sube o conserva <code>mazatlan_secciones_5pct_wgs84.geojson</code>.</li>
+          <li>Activa GitHub Pages en <b>Settings → Pages</b>.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script>
+    const DATA_URL = 'electoral_mazatlan_2024.json';
+    const GEOJSON_URLS = [
+      'mazatlan_secciones_5pct_wgs84.geojson',
+      'data/mazatlan_secciones_5pct_wgs84.geojson'
+    ];
+
+    let map;
+    let electoral = {};
+    let resumen = {};
+    let geojsonLayer = null;
+    let geojsonData = null;
+    let selectedSection = null;
+    let districtFilter = '';
+    let blockFilter = '';
+    let metric = 'ganador_bloque';
+    let legendControl = null;
+
+    const metricSelect = document.getElementById('metricSelect');
+    const blockFilterEl = document.getElementById('blockFilter');
+    const districtSelect = document.getElementById('districtSelect');
+    const sectionInput = document.getElementById('sectionInput');
+    const searchBtn = document.getElementById('searchBtn');
+    const resetBtn = document.getElementById('resetBtn');
+    const fitBtn = document.getElementById('fitBtn');
+    const statusText = document.getElementById('statusText');
+    const sectionDetail = document.getElementById('sectionDetail');
+    const sectionTable = document.getElementById('sectionTable');
+    const mapNote = document.getElementById('mapNote');
+
+    const fmt = new Intl.NumberFormat('es-MX');
+
+    function initMap() {
+      map = L.map('map', { preferCanvas: true }).setView([23.245, -106.41], 11);
+
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; OpenStreetMap contributors'
+      }).addTo(map);
+    }
+
+    function asNumber(value) {
+      const n = Number(value);
+      return Number.isFinite(n) ? n : 0;
+    }
+
+    function getFeatureSection(feature) {
+      const p = feature.properties || {};
+      return String(p.seccion ?? p.SECCION ?? p.Seccion ?? p.SECC ?? p.section ?? '').trim();
+    }
+
+    function getFeatureDistrict(feature) {
+      const p = feature.properties || {};
+      return String(p.distrito_l ?? p.DISTRITO_L ?? p.distrito ?? p.Distrito ?? '').trim();
+    }
+
+    function getData(seccion) {
+      return electoral[String(seccion)] || null;
+    }
+
+    function colorForGanadorBloque(d) {
+      if (!d) return '#cbd5e1';
+      if (d.ganador_por_bloque === 'Morena-PVEM') return '#8b1e3f';
+      if (d.ganador_por_bloque === 'Fuerza y Corazón (PAN-PRI-PRD-PAS)') return '#1d4ed8';
+      return '#6b7280';
+    }
+
+    function colorForGanadorBinario(d) {
+      if (!d) return '#cbd5e1';
+      if (d.ganador_binario_fuerza_vs_no_fuerza === 'Fuerza y Corazón (PAN-PRI-PRD-PAS)') return '#1d4ed8';
+      if (d.ganador_binario_fuerza_vs_no_fuerza === 'No Fuerza / Morena y otros') return '#8b1e3f';
+      if (d.ganador_binario_fuerza_vs_no_fuerza === 'Empate') return '#ca8a04';
+      return '#6b7280';
+    }
+
+    function colorForPartido(d) {
+      if (!d) return '#cbd5e1';
+      const partido = String(d.ganador_partido_individual || '');
+      if (partido === 'MORENA') return '#8b1e3f';
+      if (partido === 'PAN') return '#1d4ed8';
+      if (partido === 'PRI') return '#ef4444';
+      if (partido === 'PAS') return '#7c3aed';
+      return '#6b7280';
+    }
+
+    function colorForParticipacion(d) {
+      if (!d) return '#cbd5e1';
+      const v = asNumber(d.participacion_final_pct);
+      if (v < 45) return '#fee2e2';
+      if (v < 50) return '#fed7aa';
+      if (v < 55) return '#fde68a';
+      if (v < 60) return '#bbf7d0';
+      return '#16a34a';
+    }
+
+    function colorForMargen(d) {
+      if (!d) return '#cbd5e1';
+      const v = Math.abs(asNumber(d.margen_bloque_pp));
+      if (v < 5) return '#dc2626';
+      if (v < 10) return '#f97316';
+      if (v < 20) return '#eab308';
+      return '#16a34a';
+    }
+
+    function colorForCompetitividad(d) {
+      if (!d) return '#cbd5e1';
+      const c = String(d.competitividad || '');
+      if (c === 'Muy competida') return '#dc2626';
+      if (c === 'Competida') return '#f97316';
+      if (c === 'Ventaja media') return '#eab308';
+      if (c === 'Ventaja amplia') return '#16a34a';
+      return '#6b7280';
+    }
+
+    function fillColor(d) {
+      if (metric === 'ganador_bloque') return colorForGanadorBloque(d);
+      if (metric === 'ganador_binario') return colorForGanadorBinario(d);
+      if (metric === 'partido') return colorForPartido(d);
+      if (metric === 'participacion') return colorForParticipacion(d);
+      if (metric === 'margen') return colorForMargen(d);
+      if (metric === 'competitividad') return colorForCompetitividad(d);
+      return '#cbd5e1';
+    }
+
+    function featurePassesFilters(feature) {
+      const seccion = getFeatureSection(feature);
+      const distrito = getFeatureDistrict(feature);
+      const d = getData(seccion);
+
+      if (districtFilter && String(distrito) !== String(districtFilter)) return false;
+
+      if (blockFilter) {
+        const a = d?.ganador_por_bloque || '';
+        const b = d?.ganador_binario_fuerza_vs_no_fuerza || '';
+        if (a !== blockFilter && b !== blockFilter) return false;
+      }
+
+      return true;
+    }
+
+    function styleFeature(feature) {
+      const seccion = getFeatureSection(feature);
+      const d = getData(seccion);
+      const visible = featurePassesFilters(feature);
+      const isSelected = selectedSection && String(selectedSection) === String(seccion);
+
+      return {
+        color: isSelected ? '#111827' : '#334155',
+        weight: isSelected ? 3 : 1,
+        fillColor: fillColor(d),
+        fillOpacity: visible ? (isSelected ? 0.86 : 0.60) : 0.06,
+        opacity: visible ? 0.95 : 0.12
+      };
+    }
+
+    function popupContent(feature) {
+      const seccion = getFeatureSection(feature);
+      const distrito = getFeatureDistrict(feature);
+      const d = getData(seccion);
+
+      if (!d) {
+        return `<div class="popup"><h3>Sección ${seccion}</h3><p>Sin datos electorales asociados.</p></div>`;
+      }
+
+      const color = fillColor(d);
+      return `
+        <div class="popup">
+          <h3>Sección ${seccion}</h3>
+          <span class="pill" style="background:${color};">${escapeHtml(d.ganador_por_bloque || 'Sin ganador')}</span>
+          <div class="popup-row"><span>Distrito local</span><span>${escapeHtml(distrito || 'N/D')}</span></div>
+          <div class="popup-row"><span>Partido ganador</span><span>${escapeHtml(d.ganador_partido_individual || 'N/D')}</span></div>
+          <div class="popup-row"><span>Lista nominal</span><span>${fmt.format(asNumber(d.lista_nominal_2024))}</span></div>
+          <div class="popup-row"><span>Votos totales</span><span>${fmt.format(asNumber(d.total_votos_final))}</span></div>
+          <div class="popup-row"><span>Participación</span><span>${asNumber(d.participacion_final_pct).toFixed(2)}%</span></div>
+          <div class="popup-row"><span>Fuerza y Corazón</span><span>${fmt.format(asNumber(d.votos_fuerza_corazon_pan_pri_prd_pas))}</span></div>
+          <div class="popup-row"><span>Morena-PVEM</span><span>${fmt.format(asNumber(d.votos_morena_pvem))}</span></div>
+          <div class="popup-row"><span>Otros</span><span>${fmt.format(asNumber(d.votos_otros_mc_pt_pes_ind))}</span></div>
+          <div class="popup-row"><span>Margen bloque</span><span>${fmt.format(asNumber(d.margen_bloque_votos))} votos · ${asNumber(d.margen_bloque_pp).toFixed(2)} pp</span></div>
+          <div class="popup-row"><span>Competitividad</span><span>${escapeHtml(d.competitividad || 'N/D')}</span></div>
+        </div>
+      `;
+    }
+
+    function onEachFeature(feature, layer) {
+      layer.bindPopup(() => popupContent(feature));
+
+      layer.on({
+        click: () => {
+          const seccion = getFeatureSection(feature);
+          selectSection(seccion, true);
+        },
+        mouseover: () => {
+          layer.setStyle({ weight: 2, opacity: 1 });
+          if (!L.Browser.ie && !L.Browser.opera && !L.Browser.edge) layer.bringToFront();
+        },
+        mouseout: () => {
+          if (geojsonLayer) geojsonLayer.resetStyle(layer);
+          refreshStyles();
+        }
+      });
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;')
+        .replaceAll("'", '&#039;');
+    }
+
+    function setKpis() {
+      document.getElementById('kpiSecciones').textContent = fmt.format(resumen.secciones || Object.keys(electoral).length);
+      document.getElementById('kpiLista').textContent = fmt.format(resumen.lista_nominal_total || 0);
+      document.getElementById('kpiVotos').textContent = fmt.format(resumen.votos_totales || 0);
+      document.getElementById('kpiPart').textContent = `${asNumber(resumen.participacion_ponderada_pct).toFixed(2)}%`;
+    }
+
+    function refreshStyles() {
+      if (!geojsonLayer) return;
+      geojsonLayer.eachLayer(layer => {
+        layer.setStyle(styleFeature(layer.feature));
+      });
+      updateVisibleStatus();
+      updateTable();
+    }
+
+    function updateVisibleStatus() {
+      if (!geojsonData) {
+        statusText.textContent = `Datos electorales cargados: ${fmt.format(Object.keys(electoral).length)} secciones. Falta el GeoJSON para pintar el mapa.`;
+        return;
+      }
+
+      let visibles = 0;
+      let conDatos = 0;
+      geojsonData.features.forEach(f => {
+        if (featurePassesFilters(f)) visibles++;
+        if (getData(getFeatureSection(f))) conDatos++;
+      });
+
+      statusText.textContent = `Visibles: ${fmt.format(visibles)} secciones · Con datos electorales cruzados: ${fmt.format(conDatos)}.`;
+    }
+
+    function populateDistricts() {
+      if (!geojsonData) return;
+      const districts = [...new Set(
+        geojsonData.features
+          .map(getFeatureDistrict)
+          .filter(Boolean)
+      )].sort((a,b) => Number(a) - Number(b));
+
+      districtSelect.innerHTML = `<option value="">Todos los distritos</option>`;
+      districts.forEach(d => {
+        const count = geojsonData.features.filter(f => getFeatureDistrict(f) === d).length;
+        const opt = document.createElement('option');
+        opt.value = d;
+        opt.textContent = `Distrito ${d} · ${count} secciones`;
+        districtSelect.appendChild(opt);
+      });
+    }
+
+    function selectSection(seccion, openPopup = false) {
+      selectedSection = String(seccion || '').trim();
+      sectionInput.value = selectedSection;
+
+      const d = getData(selectedSection);
+      updateDetail(selectedSection, d);
+
+      if (geojsonLayer) {
+        let target = null;
+        geojsonLayer.eachLayer(layer => {
+          const s = getFeatureSection(layer.feature);
+          if (String(s) === String(selectedSection)) target = layer;
+        });
+
+        refreshStyles();
+
+        if (target) {
+          target.bringToFront();
+          map.fitBounds(target.getBounds(), { padding: [35, 35] });
+          if (openPopup) target.openPopup();
+        }
+      }
+
+      updateTable();
+    }
+
+    function updateDetail(seccion, d) {
+      if (!seccion || !d) {
+        sectionDetail.innerHTML = `<p>Selecciona una sección en el mapa o usa el buscador.</p>`;
+        return;
+      }
+
+      const total = Math.max(asNumber(d.total_votos_final), 1);
+      const fuerzaPct = asNumber(d.votos_fuerza_corazon_pan_pri_prd_pas) / total * 100;
+      const morenaPct = asNumber(d.votos_morena_pvem) / total * 100;
+      const otrosPct = asNumber(d.votos_otros_mc_pt_pes_ind) / total * 100;
+
+      sectionDetail.innerHTML = `
+        <div class="big">Sección ${escapeHtml(seccion)}</div>
+        <p><b>${escapeHtml(d.ganador_por_bloque || 'Sin ganador')}</b> · ${escapeHtml(d.ganador_partido_individual || '')}</p>
+        <div class="bar-group">
+          ${barRow('Fuerza y Corazón', fuerzaPct, d.votos_fuerza_corazon_pan_pri_prd_pas, '#1d4ed8')}
+          ${barRow('Morena-PVEM', morenaPct, d.votos_morena_pvem, '#8b1e3f')}
+          ${barRow('Otros', otrosPct, d.votos_otros_mc_pt_pes_ind, '#6b7280')}
+        </div>
+        <p style="margin-top:10px;">
+          Lista nominal: <b>${fmt.format(asNumber(d.lista_nominal_2024))}</b><br>
+          Participación: <b>${asNumber(d.participacion_final_pct).toFixed(2)}%</b><br>
+          Margen: <b>${fmt.format(asNumber(d.margen_bloque_votos))} votos · ${asNumber(d.margen_bloque_pp).toFixed(2)} pp</b><br>
+          Lectura: <b>${escapeHtml(d.competitividad || 'N/D')}</b>
+        </p>
+      `;
+    }
+
+    function barRow(label, pct, votes, color) {
+      return `
+        <div>
+          <div class="bar-label"><span>${escapeHtml(label)}</span><span>${fmt.format(asNumber(votes))} · ${pct.toFixed(1)}%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:${Math.max(0, Math.min(100, pct))}%; background:${color};"></div></div>
+        </div>
+      `;
+    }
+
+    function getSortedRows() {
+      let rows = Object.values(electoral);
+
+      if (blockFilter) {
+        rows = rows.filter(d => d.ganador_por_bloque === blockFilter || d.ganador_binario_fuerza_vs_no_fuerza === blockFilter);
+      }
+
+      if (districtFilter && geojsonData) {
+        const valid = new Set(
+          geojsonData.features
+            .filter(f => String(getFeatureDistrict(f)) === String(districtFilter))
+            .map(getFeatureSection)
+        );
+        rows = rows.filter(d => valid.has(String(d.seccion)));
+      }
+
+      if (metric === 'margen' || metric === 'competitividad') {
+        rows = rows.sort((a,b) => Math.abs(asNumber(a.margen_bloque_pp)) - Math.abs(asNumber(b.margen_bloque_pp)));
+      } else if (metric === 'participacion') {
+        rows = rows.sort((a,b) => asNumber(b.participacion_final_pct) - asNumber(a.participacion_final_pct));
+      } else {
+        rows = rows.sort((a,b) => Number(a.seccion) - Number(b.seccion));
+      }
+
+      return rows.slice(0, 120);
+    }
+
+    function updateTable() {
+      const rows = getSortedRows();
+      sectionTable.innerHTML = rows.map(d => {
+        const selected = selectedSection && String(selectedSection) === String(d.seccion);
+        return `
+          <tr onclick="selectSection('${d.seccion}', true)" style="cursor:pointer; background:${selected ? '#f1f5f9' : 'white'};">
+            <td><strong>${escapeHtml(d.seccion)}</strong></td>
+            <td>${escapeHtml(d.ganador_partido_individual || '')}<br><span style="font-size:11px;">${escapeHtml(d.ganador_por_bloque || '')}</span></td>
+            <td>${asNumber(d.participacion_final_pct).toFixed(1)}%</td>
+            <td>${asNumber(d.margen_bloque_pp).toFixed(1)} pp</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function fitVisibleBounds() {
+      if (!geojsonLayer) return;
+
+      const layers = [];
+      geojsonLayer.eachLayer(layer => {
+        if (featurePassesFilters(layer.feature)) layers.push(layer);
+      });
+
+      if (!layers.length) {
+        map.fitBounds(geojsonLayer.getBounds(), { padding: [20,20] });
+        return;
+      }
+
+      const group = L.featureGroup(layers);
+      map.fitBounds(group.getBounds(), { padding: [25,25] });
+    }
+
+    function legendRows() {
+      if (metric === 'ganador_bloque') {
+        return [
+          ['#8b1e3f', 'Morena-PVEM'],
+          ['#1d4ed8', 'Fuerza y Corazón'],
+          ['#cbd5e1', 'Sin dato']
+        ];
+      }
+
+      if (metric === 'ganador_binario') {
+        return [
+          ['#8b1e3f', 'No Fuerza / Morena y otros'],
+          ['#1d4ed8', 'Fuerza y Corazón'],
+          ['#ca8a04', 'Empate'],
+          ['#cbd5e1', 'Sin dato']
+        ];
+      }
+
+      if (metric === 'partido') {
+        return [
+          ['#8b1e3f', 'MORENA'],
+          ['#1d4ed8', 'PAN'],
+          ['#ef4444', 'PRI'],
+          ['#7c3aed', 'PAS'],
+          ['#cbd5e1', 'Sin dato']
+        ];
+      }
+
+      if (metric === 'participacion') {
+        return [
+          ['#fee2e2', 'Menos de 45%'],
+          ['#fed7aa', '45% a 49.9%'],
+          ['#fde68a', '50% a 54.9%'],
+          ['#bbf7d0', '55% a 59.9%'],
+          ['#16a34a', '60% o más']
+        ];
+      }
+
+      if (metric === 'margen' || metric === 'competitividad') {
+        return [
+          ['#dc2626', 'Muy competida: < 5 pp'],
+          ['#f97316', 'Competida: 5 a 9.9 pp'],
+          ['#eab308', 'Ventaja media: 10 a 19.9 pp'],
+          ['#16a34a', 'Ventaja amplia: 20 pp o más']
+        ];
+      }
+
+      return [['#cbd5e1', 'Sin dato']];
+    }
+
+    function updateLegend() {
+      if (legendControl) {
+        map.removeControl(legendControl);
+      }
+
+      legendControl = L.control({ position: 'bottomright' });
+      legendControl.onAdd = function() {
+        const div = L.DomUtil.create('div', 'legend');
+        const title = metricSelect.options[metricSelect.selectedIndex].text;
+        div.innerHTML = `<div class="legend-title">${escapeHtml(title)}</div>` +
+          legendRows().map(([color, label]) => `
+            <div class="legend-row"><span class="swatch" style="background:${color};"></span>${escapeHtml(label)}</div>
+          `).join('');
+        return div;
+      };
+      legendControl.addTo(map);
+    }
+
+    async function fetchJsonAny(urls) {
+      let lastError = null;
+      for (const url of urls) {
+        try {
+          const res = await fetch(url + '?v=' + Date.now());
+          if (!res.ok) throw new Error(`${url}: ${res.status}`);
+          return await res.json();
+        } catch (err) {
+          lastError = err;
+        }
+      }
+      throw lastError;
+    }
+
+    async function boot() {
+      initMap();
+
+      const dataResponse = await fetch(DATA_URL + '?v=' + Date.now());
+      if (!dataResponse.ok) throw new Error('No se pudo cargar electoral_mazatlan_2024.json');
+      const payload = await dataResponse.json();
+
+      resumen = payload.resumen || {};
+      electoral = payload.secciones || {};
+
+      setKpis();
+      updateTable();
+
+      try {
+        geojsonData = await fetchJsonAny(GEOJSON_URLS);
+        geojsonLayer = L.geoJSON(geojsonData, {
+          style: styleFeature,
+          onEachFeature
+        }).addTo(map);
+
+        populateDistricts();
+        map.fitBounds(geojsonLayer.getBounds(), { padding: [20,20] });
+        updateLegend();
+        updateVisibleStatus();
+      } catch (err) {
+        console.warn(err);
+        mapNote.style.display = 'block';
+        updateVisibleStatus();
+        updateLegend();
+      }
+
+      metricSelect.addEventListener('change', () => {
+        metric = metricSelect.value;
+        refreshStyles();
+        updateLegend();
+      });
+
+      blockFilterEl.addEventListener('change', () => {
+        blockFilter = blockFilterEl.value;
+        refreshStyles();
+        fitVisibleBounds();
+      });
+
+      districtSelect.addEventListener('change', () => {
+        districtFilter = districtSelect.value;
+        refreshStyles();
+        fitVisibleBounds();
+      });
+
+      searchBtn.addEventListener('click', () => {
+        const s = String(sectionInput.value || '').trim();
+        if (s) selectSection(s, true);
+      });
+
+      sectionInput.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter') {
+          const s = String(sectionInput.value || '').trim();
+          if (s) selectSection(s, true);
+        }
+      });
+
+      resetBtn.addEventListener('click', () => {
+        selectedSection = null;
+        districtFilter = '';
+        blockFilter = '';
+        sectionInput.value = '';
+        districtSelect.value = '';
+        blockFilterEl.value = '';
+        sectionDetail.innerHTML = `<p>Selecciona una sección en el mapa o usa el buscador.</p>`;
+        refreshStyles();
+        fitVisibleBounds();
+      });
+
+      fitBtn.addEventListener('click', () => fitVisibleBounds());
+    }
+
+    boot().catch(err => {
+      console.error(err);
+      statusText.textContent = 'Error al cargar los archivos. Revisa que index.html y electoral_mazatlan_2024.json estén en el mismo repositorio.';
+      mapNote.style.display = 'block';
+      mapNote.innerHTML = `
+        <h2>Error al cargar el sitio</h2>
+        <p>${escapeHtml(err.message || err)}</p>
+        <p>Revisa que <code>electoral_mazatlan_2024.json</code> esté junto al <code>index.html</code>.</p>
+      `;
+    });
+  </script>
+</body>
+</html>

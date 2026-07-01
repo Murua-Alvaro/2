@@ -1,0 +1,18 @@
+INSTRUCCIONES RÁPIDAS
+
+1. Sube estos archivos al repositorio de GitHub:
+   - index.html
+   - electoral_mazatlan_2024.json
+   - electoral_mazatlan_2024.csv
+
+2. Conserva o sube el archivo de polígonos del mapa anterior:
+   - mazatlan_secciones_5pct_wgs84.geojson
+
+3. Si GitHub Pages ya estaba activado, espera unos segundos y actualiza la página.
+
+4. Si el mapa abre pero no se ven secciones:
+   - revisa que el GeoJSON se llame exactamente mazatlan_secciones_5pct_wgs84.geojson
+   - revisa que esté en la raíz del repositorio, no dentro de otra carpeta
+   - revisa que el GeoJSON tenga una propiedad llamada seccion, SECCION o Seccion
+
+5. El mapa cruza datos por número de sección. 

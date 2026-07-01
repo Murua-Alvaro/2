@@ -1,0 +1,524 @@
+﻿municipio,seccion,lista_nominal_2024,total_votos_final,participacion_final_pct,votos_fuerza_corazon_pan_pri_prd_pas,votos_morena_pvem,votos_otros_mc_pt_pes_ind,ganador_binario_fuerza_vs_no_fuerza,ganador_por_bloque,ganador_partido_individual,ganador_opcion_boleta,margen_bloque_votos,margen_bloque_pp,abstencionismo_pct,participacion_nivel,competitividad
+MAZATLAN,2540,222,116.0,52.25,45.0,57.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,12,10.34,47.75,Media-alta,Ventaja media
+MAZATLAN,2541,377,203.0,53.85,69.0,109.0,18.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,40,19.7,46.15,Media-alta,Ventaja media
+MAZATLAN,2542,298,170.0,57.05,67.0,85.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,18,10.59,42.95,Alta,Ventaja media
+MAZATLAN,2543,360,219.0,60.83,99.0,108.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,9,4.11,39.17,Alta,Muy competida
+MAZATLAN,2544,286,175.0,61.19,72.0,89.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,17,9.71,38.81,Alta,Competida
+MAZATLAN,2545,375,197.0,52.53,57.0,125.0,4.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,68,34.52,47.47,Media-alta,Ventaja amplia
+MAZATLAN,2546,418,214.0,51.2,56.0,132.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,76,35.51,48.8,Media-alta,Ventaja amplia
+MAZATLAN,2547,259,144.0,55.6,31.0,95.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,64,44.44,44.4,Alta,Ventaja amplia
+MAZATLAN,2548,398,239.0,60.05,60.0,147.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,87,36.4,39.95,Alta,Ventaja amplia
+MAZATLAN,2549,272,173.0,63.6,63.0,95.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,32,18.5,36.4,Alta,Ventaja media
+MAZATLAN,2550,281,192.0,68.33,94.0,81.0,10.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,13,6.77,31.67,Alta,Competida
+MAZATLAN,2551,401,249.0,62.09,102.0,125.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,23,9.24,37.91,Alta,Competida
+MAZATLAN,2552,274,179.0,65.33,55.0,106.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,51,28.49,34.67,Alta,Ventaja amplia
+MAZATLAN,2553,189,131.0,69.31,58.0,63.0,5.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,5,3.82,30.69,Alta,Muy competida
+MAZATLAN,2554,399,255.0,63.91,111.0,114.0,23.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,3,1.18,36.09,Alta,Muy competida
+MAZATLAN,2555,388,213.0,54.9,73.0,111.0,26.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,38,17.84,45.1,Media-alta,Ventaja media
+MAZATLAN,2556,441,257.0,58.28,76.0,141.0,28.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,65,25.29,41.72,Alta,Ventaja amplia
+MAZATLAN,2557,293,183.0,62.46,79.0,84.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,5,2.73,37.54,Alta,Muy competida
+MAZATLAN,2558,218,127.0,58.26,73.0,43.0,4.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,30,23.62,41.74,Alta,Ventaja amplia
+MAZATLAN,2559,338,183.0,54.14,77.0,90.0,5.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,13,7.1,45.86,Media-alta,Competida
+MAZATLAN,2560,450,260.0,57.78,131.0,108.0,11.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,23,8.85,42.22,Alta,Competida
+MAZATLAN,2561,251,162.0,64.54,78.0,70.0,7.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,8,4.94,35.46,Alta,Muy competida
+MAZATLAN,2562,514,269.0,52.33,78.0,156.0,18.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,78,29.0,47.67,Media-alta,Ventaja amplia
+MAZATLAN,2563,348,218.0,62.64,98.0,107.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,9,4.13,37.36,Alta,Muy competida
+MAZATLAN,2564,425,273.0,64.24,145.0,99.0,24.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,46,16.85,35.76,Alta,Ventaja media
+MAZATLAN,2565,271,160.0,59.04,76.0,66.0,14.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,10,6.25,40.96,Alta,Competida
+MAZATLAN,2566,137,90.0,65.69,45.0,35.0,6.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,10,11.11,34.31,Alta,Ventaja media
+MAZATLAN,2567,378,218.0,57.67,95.0,108.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,13,5.96,42.33,Alta,Competida
+MAZATLAN,2568,218,138.0,63.3,67.0,62.0,7.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,5,3.62,36.7,Alta,Muy competida
+MAZATLAN,2569,174,97.0,55.75,40.0,44.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,4,4.12,44.25,Alta,Muy competida
+MAZATLAN,2570,329,195.0,59.27,65.0,106.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,41,21.03,40.73,Alta,Ventaja amplia
+MAZATLAN,2571,410,276.0,67.32,133.0,113.0,12.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,20,7.25,32.68,Alta,Competida
+MAZATLAN,2572,216,132.0,61.11,63.0,56.0,9.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,7,5.3,38.89,Alta,Competida
+MAZATLAN,2573,230,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2574,216,134.0,62.04,63.0,54.0,12.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,9,6.72,37.96,Alta,Competida
+MAZATLAN,2575,127,89.0,70.08,40.0,39.0,6.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,1,1.12,29.92,Alta,Muy competida
+MAZATLAN,2576,350,197.0,56.29,65.0,106.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,41,20.81,43.71,Alta,Ventaja amplia
+MAZATLAN,2577,235,143.0,60.85,77.0,59.0,6.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,18,12.59,39.15,Alta,Ventaja media
+MAZATLAN,2578,147,98.0,66.67,49.0,43.0,3.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,6,6.12,33.33,Alta,Competida
+MAZATLAN,2579,140,92.0,65.71,46.0,40.0,2.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,6,6.52,34.29,Alta,Competida
+MAZATLAN,2581,203,130.0,64.04,66.0,50.0,6.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,16,12.31,35.96,Alta,Ventaja media
+MAZATLAN,2582,219,150.0,68.49,95.0,45.0,6.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,50,33.33,31.51,Alta,Ventaja amplia
+MAZATLAN,2583,344,210.0,61.05,119.0,76.0,10.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,43,20.48,38.95,Alta,Ventaja amplia
+MAZATLAN,2584,201,121.0,60.2,69.0,42.0,7.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,27,22.31,39.8,Alta,Ventaja amplia
+MAZATLAN,2585,183,130.0,71.04,64.0,54.0,8.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,10,7.69,28.96,Alta,Competida
+MAZATLAN,2586,318,181.0,56.92,98.0,59.0,16.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,39,21.55,43.08,Alta,Ventaja amplia
+MAZATLAN,2587,318,226.0,71.07,97.0,103.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,6,2.65,28.93,Alta,Muy competida
+MAZATLAN,2588,313,193.0,61.66,86.0,91.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,5,2.59,38.34,Alta,Muy competida
+MAZATLAN,2589,325,201.0,61.85,71.0,104.0,21.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,33,16.42,38.15,Alta,Ventaja media
+MAZATLAN,2590,374,198.0,52.94,49.0,119.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,70,35.35,47.06,Media-alta,Ventaja amplia
+MAZATLAN,2591,340,192.0,56.47,46.0,121.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,75,39.06,43.53,Alta,Ventaja amplia
+MAZATLAN,2592,307,185.0,60.26,38.0,123.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,85,45.95,39.74,Alta,Ventaja amplia
+MAZATLAN,2593,302,178.0,58.94,32.0,122.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,90,50.56,41.06,Alta,Ventaja amplia
+MAZATLAN,2594,617,353.0,57.21,135.0,179.0,28.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,44,12.46,42.79,Alta,Ventaja media
+MAZATLAN,2595,425,307.0,72.24,178.0,105.0,12.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,73,23.78,27.76,Alta,Ventaja amplia
+MAZATLAN,2596,543,349.0,64.27,134.0,175.0,21.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,41,11.75,35.73,Alta,Ventaja media
+MAZATLAN,2597,1013,656.0,64.76,318.0,260.0,50.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,58,8.84,35.24,Alta,Competida
+MAZATLAN,2598,145,97.0,66.9,61.0,31.0,3.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,30,30.93,33.1,Alta,Ventaja amplia
+MAZATLAN,2599,248,160.0,64.52,75.0,60.0,19.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,15,9.38,35.48,Alta,Competida
+MAZATLAN,2600,345,205.0,59.42,98.0,88.0,14.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,10,4.88,40.58,Alta,Muy competida
+MAZATLAN,2601,566,279.0,49.29,73.0,168.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,95,34.05,50.71,Media-alta,Ventaja amplia
+MAZATLAN,2602,374,199.0,53.21,39.0,124.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,85,42.71,46.79,Media-alta,Ventaja amplia
+MAZATLAN,2603,294,146.0,49.66,53.0,76.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,23,15.75,50.34,Media-alta,Ventaja media
+MAZATLAN,2604,954,372.0,38.99,92.0,226.0,42.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,134,36.02,61.01,Media-baja,Ventaja amplia
+MAZATLAN,2605,388,211.0,54.38,64.0,124.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,60,28.44,45.62,Media-alta,Ventaja amplia
+MAZATLAN,2606,440,218.0,49.55,56.0,137.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,81,37.16,50.45,Media-alta,Ventaja amplia
+MAZATLAN,2607,7292,2919.0,40.03,721.0,1811.0,243.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,1090,37.34,59.97,Media-baja,Ventaja amplia
+MAZATLAN,2608,507,249.0,49.11,56.0,170.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,114,45.78,50.89,Media-alta,Ventaja amplia
+MAZATLAN,2609,437,176.0,40.27,51.0,101.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,50,28.41,59.73,Media-baja,Ventaja amplia
+MAZATLAN,2610,815,421.0,51.66,89.0,305.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,216,51.31,48.34,Media-alta,Ventaja amplia
+MAZATLAN,2611,563,267.0,47.42,66.0,163.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,97,36.33,52.58,Media-alta,Ventaja amplia
+MAZATLAN,2612,804,324.0,40.3,168.0,117.0,17.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,51,15.74,59.7,Media-baja,Ventaja media
+MAZATLAN,2613,5860,2510.0,42.83,908.0,1340.0,168.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,432,17.21,57.17,Media-baja,Ventaja media
+MAZATLAN,2614,931,391.0,42.0,94.0,247.0,27.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,153,39.13,58.0,Media-baja,Ventaja amplia
+MAZATLAN,2615,528,220.0,41.67,50.0,153.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,103,46.82,58.33,Media-baja,Ventaja amplia
+MAZATLAN,2616,1223,632.0,51.68,167.0,380.0,45.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,213,33.7,48.32,Media-alta,Ventaja amplia
+MAZATLAN,2617,1036,496.0,47.88,180.0,248.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,68,13.71,52.12,Media-alta,Ventaja media
+MAZATLAN,2618,6957,2535.0,36.44,833.0,1421.0,148.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,588,23.2,63.56,Media-baja,Ventaja amplia
+MAZATLAN,2619,702,260.0,37.04,212.0,8.0,23.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAS,PAS,189,72.69,62.96,Media-baja,Ventaja amplia
+MAZATLAN,2620,594,279.0,46.97,61.0,187.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,126,45.16,53.03,Media-alta,Ventaja amplia
+MAZATLAN,2621,324,204.0,62.96,83.0,108.0,4.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,25,12.25,37.04,Alta,Ventaja media
+MAZATLAN,2622,546,331.0,60.62,96.0,211.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,115,34.74,39.38,Alta,Ventaja amplia
+MAZATLAN,2623,463,275.0,59.4,102.0,151.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,49,17.82,40.6,Alta,Ventaja media
+MAZATLAN,2624,216,121.0,56.02,58.0,50.0,10.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,8,6.61,43.98,Alta,Competida
+MAZATLAN,2625,252,155.0,61.51,62.0,81.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,19,12.26,38.49,Alta,Ventaja media
+MAZATLAN,2626,559,299.0,53.49,109.0,155.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,46,15.38,46.51,Media-alta,Ventaja media
+MAZATLAN,2627,615,330.0,53.66,134.0,171.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,37,11.21,46.34,Media-alta,Ventaja media
+MAZATLAN,2628,371,199.0,53.64,43.0,130.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,87,43.72,46.36,Media-alta,Ventaja amplia
+MAZATLAN,2629,399,204.0,51.13,58.0,124.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,66,32.35,48.87,Media-alta,Ventaja amplia
+MAZATLAN,2630,277,140.0,50.54,40.0,80.0,6.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,40,28.57,49.46,Media-alta,Ventaja amplia
+MAZATLAN,2631,356,183.0,51.4,55.0,107.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,52,28.42,48.6,Media-alta,Ventaja amplia
+MAZATLAN,2632,286,190.0,66.43,35.0,132.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,97,51.05,33.57,Alta,Ventaja amplia
+MAZATLAN,2633,187,105.0,56.15,32.0,65.0,5.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,33,31.43,43.85,Alta,Ventaja amplia
+MAZATLAN,2634,266,124.0,46.62,30.0,87.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,57,45.97,53.38,Media-alta,Ventaja amplia
+MAZATLAN,2635,244,131.0,53.69,44.0,76.0,5.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,32,24.43,46.31,Media-alta,Ventaja amplia
+MAZATLAN,2636,980,536.0,54.69,172.0,309.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,137,25.56,45.31,Media-alta,Ventaja amplia
+MAZATLAN,2637,397,238.0,59.95,139.0,83.0,10.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,56,23.53,40.05,Alta,Ventaja amplia
+MAZATLAN,2638,574,305.0,53.14,126.0,136.0,18.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,10,3.28,46.86,Media-alta,Muy competida
+MAZATLAN,2639,267,152.0,56.93,61.0,80.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,19,12.5,43.07,Alta,Ventaja media
+MAZATLAN,2640,867,417.0,48.1,172.0,201.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,29,6.95,51.9,Media-alta,Competida
+MAZATLAN,2641,1506,611.0,40.57,239.0,303.0,34.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,64,10.47,59.43,Media-baja,Ventaja media
+MAZATLAN,2642,191,108.0,56.54,46.0,55.0,3.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,9,8.33,43.46,Alta,Competida
+MAZATLAN,2643,292,166.0,56.85,74.0,75.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,1,0.6,43.15,Alta,Muy competida
+MAZATLAN,2644,496,312.0,62.9,121.0,156.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,35,11.22,37.1,Alta,Ventaja media
+MAZATLAN,2645,244,150.0,61.48,76.0,59.0,6.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,17,11.33,38.52,Alta,Ventaja media
+MAZATLAN,2646,236,133.0,56.36,55.0,66.0,5.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,11,8.27,43.64,Alta,Competida
+MAZATLAN,2647,2179,795.0,36.48,338.0,385.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,47,5.91,63.52,Media-baja,Competida
+MAZATLAN,2648,617,332.0,53.81,140.0,158.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,18,5.42,46.19,Media-alta,Competida
+MAZATLAN,2649,215,142.0,66.05,89.0,41.0,4.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,48,33.8,33.95,Alta,Ventaja amplia
+MAZATLAN,2651,356,211.0,59.27,96.0,99.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,3,1.42,40.73,Alta,Muy competida
+MAZATLAN,2652,374,234.0,62.57,93.0,113.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,20,8.55,37.43,Alta,Competida
+MAZATLAN,2653,382,250.0,65.45,121.0,102.0,15.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,19,7.6,34.55,Alta,Competida
+MAZATLAN,2654,392,237.0,60.46,119.0,92.0,14.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,27,11.39,39.54,Alta,Ventaja media
+MAZATLAN,2655,980,494.0,50.41,256.0,189.0,29.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,67,13.56,49.59,Media-alta,Ventaja media
+MAZATLAN,2656,865,425.0,49.13,206.0,199.0,12.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,7,1.65,50.87,Media-alta,Muy competida
+MAZATLAN,2657,1474,683.0,46.34,364.0,255.0,32.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,109,15.96,53.66,Media-alta,Ventaja media
+MAZATLAN,2658,118,60.0,50.85,19.0,36.0,4.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,17,28.33,49.15,Media-alta,Ventaja amplia
+MAZATLAN,2659,132,88.0,66.67,51.0,23.0,8.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,28,31.82,33.33,Alta,Ventaja amplia
+MAZATLAN,2660,340,202.0,59.41,150.0,44.0,5.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,106,52.48,40.59,Alta,Ventaja amplia
+MAZATLAN,2661,384,235.0,61.2,117.0,92.0,7.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,25,10.64,38.8,Alta,Ventaja media
+MAZATLAN,2662,1432,719.0,50.21,365.0,286.0,31.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,79,10.99,49.79,Media-alta,Ventaja media
+MAZATLAN,2663,418,222.0,53.11,83.0,120.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,37,16.67,46.89,Media-alta,Ventaja media
+MAZATLAN,2664,451,253.0,56.1,109.0,119.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,10,3.95,43.9,Alta,Muy competida
+MAZATLAN,2665,784,184.0,23.47,52.0,107.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,55,29.89,76.53,Baja,Ventaja amplia
+MAZATLAN,2666,742,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2667,6306,3669.0,58.18,2347.0,1057.0,195.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,1290,35.16,41.82,Alta,Ventaja amplia
+MAZATLAN,2668,695,367.0,52.81,126.0,202.0,22.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,76,20.71,47.19,Media-alta,Ventaja amplia
+MAZATLAN,2669,511,280.0,54.79,77.0,173.0,18.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,96,34.29,45.21,Media-alta,Ventaja amplia
+MAZATLAN,2670,857,379.0,44.22,123.0,204.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,81,21.37,55.78,Media-baja,Ventaja amplia
+MAZATLAN,2671,647,297.0,45.9,80.0,177.0,23.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,97,32.66,54.1,Media-alta,Ventaja amplia
+MAZATLAN,2673,4735,2710.0,57.23,1166.0,1247.0,217.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,81,2.99,42.77,Alta,Muy competida
+MAZATLAN,2674,1177,574.0,48.77,148.0,383.0,36.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,235,40.94,51.23,Media-alta,Ventaja amplia
+MAZATLAN,2675,967,492.0,50.88,147.0,295.0,36.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,148,30.08,49.12,Media-alta,Ventaja amplia
+MAZATLAN,2676,1896,1041.0,54.91,448.0,484.0,76.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,36,3.46,45.09,Media-alta,Muy competida
+MAZATLAN,2677,1010,669.0,66.24,481.0,148.0,30.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,333,49.78,33.76,Alta,Ventaja amplia
+MAZATLAN,2678,1960,1373.0,70.05,1058.0,262.0,41.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,796,57.98,29.95,Alta,Ventaja amplia
+MAZATLAN,2679,619,383.0,61.87,277.0,79.0,20.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,198,51.7,38.13,Alta,Ventaja amplia
+MAZATLAN,2680,435,293.0,67.36,200.0,79.0,11.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,121,41.3,32.64,Alta,Ventaja amplia
+MAZATLAN,2681,454,274.0,60.35,196.0,61.0,11.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,135,49.27,39.65,Alta,Ventaja amplia
+MAZATLAN,2682,519,350.0,67.44,229.0,89.0,27.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,140,40.0,32.56,Alta,Ventaja amplia
+MAZATLAN,2683,1053,713.0,67.71,473.0,195.0,31.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,278,38.99,32.29,Alta,Ventaja amplia
+MAZATLAN,2684,1536,1080.0,70.31,662.0,339.0,52.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,323,29.91,29.69,Alta,Ventaja amplia
+MAZATLAN,2685,2299,1482.0,64.46,770.0,579.0,90.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,191,12.89,35.54,Alta,Ventaja media
+MAZATLAN,2686,1031,563.0,54.61,156.0,331.0,40.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,175,31.08,45.39,Media-alta,Ventaja amplia
+MAZATLAN,2687,1033,556.0,53.82,141.0,331.0,39.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,190,34.17,46.18,Media-alta,Ventaja amplia
+MAZATLAN,2688,1262,648.0,51.35,193.0,345.0,74.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,152,23.46,48.65,Media-alta,Ventaja amplia
+MAZATLAN,2689,953,464.0,48.69,173.0,234.0,30.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,61,13.15,51.31,Media-alta,Ventaja media
+MAZATLAN,2690,1671,971.0,58.11,460.0,432.0,61.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,28,2.88,41.89,Alta,Muy competida
+MAZATLAN,2691,13547,8365.0,61.75,3819.0,3686.0,665.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,133,1.59,38.25,Alta,Muy competida
+MAZATLAN,2692,309,196.0,63.43,82.0,88.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,6,3.06,36.57,Alta,Muy competida
+MAZATLAN,2693,1802,1054.0,58.49,447.0,481.0,102.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,34,3.23,41.51,Alta,Muy competida
+MAZATLAN,2695,1201,700.0,58.28,236.0,379.0,51.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,143,20.43,41.72,Alta,Ventaja amplia
+MAZATLAN,2696,780,462.0,59.23,143.0,270.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,127,27.49,40.77,Alta,Ventaja amplia
+MAZATLAN,2697,359,235.0,65.46,81.0,135.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,54,22.98,34.54,Alta,Ventaja amplia
+MAZATLAN,2698,4015,2401.0,59.8,865.0,1321.0,145.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,456,18.99,40.2,Alta,Ventaja media
+MAZATLAN,2699,349,244.0,69.91,86.0,137.0,18.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,51,20.9,30.09,Alta,Ventaja amplia
+MAZATLAN,2700,750,482.0,64.27,270.0,175.0,25.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,95,19.71,35.73,Alta,Ventaja media
+MAZATLAN,2701,534,315.0,58.99,120.0,159.0,23.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,39,12.38,41.01,Alta,Ventaja media
+MAZATLAN,2702,713,464.0,65.08,162.0,237.0,31.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,75,16.16,34.92,Alta,Ventaja media
+MAZATLAN,2703,603,341.0,56.55,113.0,173.0,25.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,60,17.6,43.45,Alta,Ventaja media
+MAZATLAN,2704,638,369.0,57.84,124.0,207.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,83,22.49,42.16,Alta,Ventaja amplia
+MAZATLAN,2705,524,247.0,47.14,71.0,141.0,23.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,70,28.34,52.86,Media-alta,Ventaja amplia
+MAZATLAN,2706,547,284.0,51.92,95.0,168.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,73,25.7,48.08,Media-alta,Ventaja amplia
+MAZATLAN,2707,530,302.0,56.98,106.0,164.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,58,19.21,43.02,Alta,Ventaja media
+MAZATLAN,2708,1004,624.0,62.15,272.0,292.0,34.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,20,3.21,37.85,Alta,Muy competida
+MAZATLAN,2709,307,220.0,71.66,91.0,105.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,14,6.36,28.34,Alta,Competida
+MAZATLAN,2710,454,294.0,64.76,126.0,146.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,20,6.8,35.24,Alta,Competida
+MAZATLAN,2711,641,434.0,67.71,199.0,191.0,32.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,8,1.84,32.29,Alta,Muy competida
+MAZATLAN,2712,749,472.0,63.02,200.0,232.0,28.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,32,6.78,36.98,Alta,Competida
+MAZATLAN,2713,174,99.0,56.9,31.0,58.0,5.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,27,27.27,43.1,Alta,Ventaja amplia
+MAZATLAN,2714,442,242.0,54.75,71.0,137.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,66,27.27,45.25,Media-alta,Ventaja amplia
+MAZATLAN,2715,945,458.0,48.47,89.0,294.0,43.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,205,44.76,51.53,Media-alta,Ventaja amplia
+MAZATLAN,2716,758,413.0,54.49,110.0,248.0,34.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,138,33.41,45.51,Media-alta,Ventaja amplia
+MAZATLAN,2717,1603,683.0,42.61,262.0,329.0,63.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,67,9.81,57.39,Media-baja,Competida
+MAZATLAN,2718,511,327.0,63.99,104.0,178.0,30.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,74,22.63,36.01,Alta,Ventaja amplia
+MAZATLAN,2719,437,271.0,62.01,91.0,150.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,59,21.77,37.99,Alta,Ventaja amplia
+MAZATLAN,2720,513,290.0,56.53,78.0,168.0,24.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,90,31.03,43.47,Alta,Ventaja amplia
+MAZATLAN,2721,764,410.0,53.66,128.0,246.0,21.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,118,28.78,46.34,Media-alta,Ventaja amplia
+MAZATLAN,2722,1464,965.0,65.92,563.0,330.0,54.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,233,24.15,34.08,Alta,Ventaja amplia
+MAZATLAN,2723,469,269.0,57.36,90.0,143.0,22.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,53,19.7,42.64,Alta,Ventaja media
+MAZATLAN,2724,468,286.0,61.11,102.0,135.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,33,11.54,38.89,Alta,Ventaja media
+MAZATLAN,2725,554,311.0,56.14,135.0,144.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,9,2.89,43.86,Alta,Muy competida
+MAZATLAN,2726,268,167.0,62.31,46.0,100.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,54,32.34,37.69,Alta,Ventaja amplia
+MAZATLAN,2727,350,198.0,56.57,81.0,90.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,9,4.55,43.43,Alta,Muy competida
+MAZATLAN,2728,279,143.0,51.25,59.0,72.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,13,9.09,48.75,Media-alta,Competida
+MAZATLAN,2729,430,251.0,58.37,81.0,140.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,59,23.51,41.63,Alta,Ventaja amplia
+MAZATLAN,2730,718,375.0,52.23,103.0,223.0,25.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,120,32.0,47.77,Media-alta,Ventaja amplia
+MAZATLAN,2731,608,349.0,57.4,138.0,178.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,40,11.46,42.6,Alta,Ventaja media
+MAZATLAN,2732,511,299.0,58.51,112.0,149.0,26.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,37,12.37,41.49,Alta,Ventaja media
+MAZATLAN,2733,709,496.0,69.96,233.0,225.0,25.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,8,1.61,30.04,Alta,Muy competida
+MAZATLAN,2734,548,294.0,53.65,68.0,193.0,22.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,125,42.52,46.35,Media-alta,Ventaja amplia
+MAZATLAN,2735,604,317.0,52.48,73.0,204.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,131,41.32,47.52,Media-alta,Ventaja amplia
+MAZATLAN,2736,536,289.0,53.92,81.0,173.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,92,31.83,46.08,Media-alta,Ventaja amplia
+MAZATLAN,2737,1471,700.0,47.59,184.0,419.0,49.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,235,33.57,52.41,Media-alta,Ventaja amplia
+MAZATLAN,2738,891,417.0,46.8,102.0,238.0,44.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,136,32.61,53.2,Media-alta,Ventaja amplia
+MAZATLAN,2739,568,263.0,46.3,59.0,169.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,110,41.83,53.7,Media-alta,Ventaja amplia
+MAZATLAN,2740,2262,1180.0,52.17,518.0,514.0,87.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,4,0.34,47.83,Media-alta,Muy competida
+MAZATLAN,2741,1979,1060.0,53.56,319.0,625.0,81.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,306,28.87,46.44,Media-alta,Ventaja amplia
+MAZATLAN,2742,2529,1341.0,53.02,408.0,759.0,120.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,351,26.17,46.98,Media-alta,Ventaja amplia
+MAZATLAN,2743,3019,1569.0,51.97,483.0,927.0,109.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,444,28.3,48.03,Media-alta,Ventaja amplia
+MAZATLAN,2744,2386,1227.0,51.42,403.0,686.0,92.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,283,23.06,48.58,Media-alta,Ventaja amplia
+MAZATLAN,2745,1009,530.0,52.53,156.0,307.0,42.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,151,28.49,47.47,Media-alta,Ventaja amplia
+MAZATLAN,2746,1534,841.0,54.82,265.0,497.0,56.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,232,27.59,45.18,Media-alta,Ventaja amplia
+MAZATLAN,2747,302,173.0,57.28,63.0,97.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,34,19.65,42.72,Alta,Ventaja media
+MAZATLAN,2748,199,144.0,72.36,52.0,77.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,25,17.36,27.64,Alta,Ventaja media
+MAZATLAN,2749,551,295.0,53.54,98.0,166.0,21.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,68,23.05,46.46,Media-alta,Ventaja amplia
+MAZATLAN,2750,251,129.0,51.39,42.0,74.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,32,24.81,48.61,Media-alta,Ventaja amplia
+MAZATLAN,2751,662,453.0,68.43,159.0,252.0,27.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,93,20.53,31.57,Alta,Ventaja amplia
+MAZATLAN,2752,492,278.0,56.5,73.0,161.0,27.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,88,31.65,43.5,Alta,Ventaja amplia
+MAZATLAN,2753,545,282.0,51.74,95.0,156.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,61,21.63,48.26,Media-alta,Ventaja amplia
+MAZATLAN,2754,536,239.0,44.59,35.0,158.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,123,51.46,55.41,Media-baja,Ventaja amplia
+MAZATLAN,2755,529,334.0,63.14,126.0,165.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,39,11.68,36.86,Alta,Ventaja media
+MAZATLAN,2756,249,180.0,72.29,80.0,85.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,5,2.78,27.71,Alta,Muy competida
+MAZATLAN,2757,272,206.0,75.74,79.0,103.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,24,11.65,24.26,Alta,Ventaja media
+MAZATLAN,2758,291,195.0,67.01,97.0,82.0,12.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,15,7.69,32.99,Alta,Competida
+MAZATLAN,2759,367,240.0,65.4,111.0,102.0,14.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,9,3.75,34.6,Alta,Muy competida
+MAZATLAN,2760,398,293.0,73.62,123.0,136.0,28.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,13,4.44,26.38,Alta,Muy competida
+MAZATLAN,2761,805,525.0,65.22,243.0,224.0,40.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,19,3.62,34.78,Alta,Muy competida
+MAZATLAN,2762,1079,609.0,56.44,198.0,343.0,38.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,145,23.81,43.56,Alta,Ventaja amplia
+MAZATLAN,2763,882,533.0,60.43,232.0,236.0,50.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,4,0.75,39.57,Alta,Muy competida
+MAZATLAN,2764,180,118.0,65.56,58.0,53.0,4.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,5,4.24,34.44,Alta,Muy competida
+MAZATLAN,2765,401,259.0,64.59,126.0,105.0,19.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,21,8.11,35.41,Alta,Competida
+MAZATLAN,2766,339,187.0,55.16,53.0,104.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,51,27.27,44.84,Alta,Ventaja amplia
+MAZATLAN,2767,415,237.0,57.11,72.0,129.0,21.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,57,24.05,42.89,Alta,Ventaja amplia
+MAZATLAN,2768,342,205.0,59.94,79.0,90.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,11,5.37,40.06,Alta,Competida
+MAZATLAN,2769,581,334.0,57.49,108.0,174.0,31.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,66,19.76,42.51,Alta,Ventaja media
+MAZATLAN,2770,707,414.0,58.56,136.0,222.0,42.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,86,20.77,41.44,Alta,Ventaja amplia
+MAZATLAN,2771,413,226.0,54.72,76.0,118.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,42,18.58,45.28,Media-alta,Ventaja media
+MAZATLAN,2772,356,251.0,70.51,133.0,92.0,14.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,41,16.33,29.49,Alta,Ventaja media
+MAZATLAN,2773,392,257.0,65.56,124.0,110.0,12.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,14,5.45,34.44,Alta,Competida
+MAZATLAN,2774,616,434.0,70.45,227.0,163.0,33.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,64,14.75,29.55,Alta,Ventaja media
+MAZATLAN,2775,530,313.0,59.06,152.0,132.0,20.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,20,6.39,40.94,Alta,Competida
+MAZATLAN,2776,457,319.0,69.8,190.0,101.0,16.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,89,27.9,30.2,Alta,Ventaja amplia
+MAZATLAN,2777,431,282.0,65.43,148.0,110.0,19.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,38,13.48,34.57,Alta,Ventaja media
+MAZATLAN,2778,339,235.0,69.32,115.0,100.0,15.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,15,6.38,30.68,Alta,Competida
+MAZATLAN,2779,332,240.0,72.29,140.0,75.0,21.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,65,27.08,27.71,Alta,Ventaja amplia
+MAZATLAN,2780,443,260.0,58.69,137.0,104.0,19.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,33,12.69,41.31,Alta,Ventaja media
+MAZATLAN,2781,499,315.0,63.13,159.0,126.0,22.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,33,10.48,36.87,Alta,Ventaja media
+MAZATLAN,2782,417,258.0,61.87,105.0,125.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,20,7.75,38.13,Alta,Competida
+MAZATLAN,2783,1035,600.0,57.97,246.0,275.0,58.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,29,4.83,42.03,Alta,Muy competida
+MAZATLAN,2784,687,468.0,68.12,211.0,206.0,35.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,5,1.07,31.88,Alta,Muy competida
+MAZATLAN,2785,423,245.0,57.92,98.0,119.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,21,8.57,42.08,Alta,Competida
+MAZATLAN,2786,451,315.0,69.84,137.0,145.0,25.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,8,2.54,30.16,Alta,Muy competida
+MAZATLAN,2787,374,209.0,55.88,88.0,100.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,12,5.74,44.12,Alta,Competida
+MAZATLAN,2788,488,308.0,63.11,146.0,135.0,23.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,11,3.57,36.89,Alta,Muy competida
+MAZATLAN,2789,509,290.0,56.97,92.0,156.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,64,22.07,43.03,Alta,Ventaja amplia
+MAZATLAN,2790,404,240.0,59.41,103.0,108.0,21.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,5,2.08,40.59,Alta,Muy competida
+MAZATLAN,2791,684,403.0,58.92,141.0,210.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,69,17.12,41.08,Alta,Ventaja media
+MAZATLAN,2792,337,189.0,56.08,58.0,109.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,51,26.98,43.92,Alta,Ventaja amplia
+MAZATLAN,2793,329,175.0,53.19,47.0,107.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,60,34.29,46.81,Media-alta,Ventaja amplia
+MAZATLAN,2794,386,51.0,13.21,40.0,3.0,0.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,37,72.55,86.79,Baja,Ventaja amplia
+MAZATLAN,2795,426,229.0,53.76,67.0,124.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,57,24.89,46.24,Media-alta,Ventaja amplia
+MAZATLAN,2796,616,328.0,53.25,65.0,211.0,25.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,146,44.51,46.75,Media-alta,Ventaja amplia
+MAZATLAN,2797,460,249.0,54.13,67.0,142.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,75,30.12,45.87,Media-alta,Ventaja amplia
+MAZATLAN,2798,972,542.0,55.76,137.0,340.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,203,37.45,44.24,Alta,Ventaja amplia
+MAZATLAN,2799,849,434.0,51.12,108.0,262.0,38.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,154,35.48,48.88,Media-alta,Ventaja amplia
+MAZATLAN,2800,1024,488.0,47.66,114.0,296.0,41.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,182,37.3,52.34,Media-alta,Ventaja amplia
+MAZATLAN,2801,679,303.0,44.62,75.0,190.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,115,37.95,55.38,Media-baja,Ventaja amplia
+MAZATLAN,2802,439,230.0,52.39,55.0,150.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,95,41.3,47.61,Media-alta,Ventaja amplia
+MAZATLAN,2803,264,99.0,37.5,28.0,62.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,34,34.34,62.5,Media-baja,Ventaja amplia
+MAZATLAN,2804,4929,2500.0,50.72,835.0,1385.0,202.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,550,22.0,49.28,Media-alta,Ventaja amplia
+MAZATLAN,2805,786,312.0,39.69,69.0,191.0,24.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,122,39.1,60.31,Media-baja,Ventaja amplia
+MAZATLAN,2806,502,239.0,47.61,45.0,162.0,18.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,117,48.95,52.39,Media-alta,Ventaja amplia
+MAZATLAN,2807,2244,867.0,38.64,225.0,522.0,59.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,297,34.26,61.36,Media-baja,Ventaja amplia
+MAZATLAN,2809,3006,1407.0,46.81,243.0,806.0,85.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,563,40.01,53.19,Media-alta,Ventaja amplia
+MAZATLAN,2810,1261,474.0,37.59,129.0,297.0,26.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,168,35.44,62.41,Media-baja,Ventaja amplia
+MAZATLAN,2811,421,215.0,51.07,56.0,122.0,25.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,66,30.7,48.93,Media-alta,Ventaja amplia
+MAZATLAN,2812,586,286.0,48.81,71.0,175.0,24.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,104,36.36,51.19,Media-alta,Ventaja amplia
+MAZATLAN,2813,746,391.0,52.41,106.0,239.0,30.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,133,34.02,47.59,Media-alta,Ventaja amplia
+MAZATLAN,2814,702,322.0,45.87,80.0,203.0,22.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,123,38.2,54.13,Media-alta,Ventaja amplia
+MAZATLAN,2815,646,317.0,49.07,93.0,188.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,95,29.97,50.93,Media-alta,Ventaja amplia
+MAZATLAN,2816,730,378.0,51.78,88.0,226.0,32.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,138,36.51,48.22,Media-alta,Ventaja amplia
+MAZATLAN,2817,520,284.0,54.62,68.0,178.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,110,38.73,45.38,Media-alta,Ventaja amplia
+MAZATLAN,2818,559,327.0,58.5,75.0,211.0,24.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,136,41.59,41.5,Alta,Ventaja amplia
+MAZATLAN,2819,270,146.0,54.07,37.0,90.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,53,36.3,45.93,Media-alta,Ventaja amplia
+MAZATLAN,2820,452,265.0,58.63,84.0,148.0,24.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,64,24.15,41.37,Alta,Ventaja amplia
+MAZATLAN,2821,513,305.0,59.45,93.0,174.0,25.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,81,26.56,40.55,Alta,Ventaja amplia
+MAZATLAN,2822,460,252.0,54.78,58.0,165.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,107,42.46,45.22,Media-alta,Ventaja amplia
+MAZATLAN,2823,465,261.0,56.13,95.0,139.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,44,16.86,43.87,Alta,Ventaja media
+MAZATLAN,2824,380,214.0,56.32,55.0,130.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,75,35.05,43.68,Alta,Ventaja amplia
+MAZATLAN,2825,402,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2826,405,221.0,54.57,86.0,105.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,19,8.6,45.43,Media-alta,Competida
+MAZATLAN,2827,613,329.0,53.67,120.0,165.0,25.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,45,13.68,46.33,Media-alta,Ventaja media
+MAZATLAN,2828,461,271.0,58.79,95.0,143.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,48,17.71,41.21,Alta,Ventaja media
+MAZATLAN,2829,285,174.0,61.05,62.0,92.0,4.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,30,17.24,38.95,Alta,Ventaja media
+MAZATLAN,2830,1050,565.0,53.81,147.0,362.0,27.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,215,38.05,46.19,Media-alta,Ventaja amplia
+MAZATLAN,2831,962,261.0,27.13,72.0,161.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,89,34.1,72.87,Baja,Ventaja amplia
+MAZATLAN,2832,697,320.0,45.91,100.0,193.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,93,29.06,54.09,Media-alta,Ventaja amplia
+MAZATLAN,2833,1193,755.0,63.29,397.0,297.0,41.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,100,13.25,36.71,Alta,Ventaja media
+MAZATLAN,2834,547,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2835,1264,642.0,50.79,173.0,418.0,40.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,245,38.16,49.21,Media-alta,Ventaja amplia
+MAZATLAN,2836,591,361.0,61.08,119.0,191.0,26.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,72,19.94,38.92,Alta,Ventaja media
+MAZATLAN,2837,642,335.0,52.18,96.0,183.0,39.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,87,25.97,47.82,Media-alta,Ventaja amplia
+MAZATLAN,2838,258,139.0,53.88,38.0,77.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,39,28.06,46.12,Media-alta,Ventaja amplia
+MAZATLAN,2839,357,193.0,54.06,62.0,97.0,24.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,35,18.13,45.94,Media-alta,Ventaja media
+MAZATLAN,2840,205,118.0,57.56,40.0,65.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,25,21.19,42.44,Alta,Ventaja amplia
+MAZATLAN,2841,265,156.0,58.87,46.0,97.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,51,32.69,41.13,Alta,Ventaja amplia
+MAZATLAN,2842,475,243.0,51.16,78.0,124.0,18.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,46,18.93,48.84,Media-alta,Ventaja media
+MAZATLAN,2843,477,248.0,51.99,61.0,160.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,99,39.92,48.01,Media-alta,Ventaja amplia
+MAZATLAN,2844,405,222.0,54.81,72.0,138.0,5.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,66,29.73,45.19,Media-alta,Ventaja amplia
+MAZATLAN,2845,376,195.0,51.86,61.0,119.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,58,29.74,48.14,Media-alta,Ventaja amplia
+MAZATLAN,2846,509,262.0,51.47,58.0,173.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,115,43.89,48.53,Media-alta,Ventaja amplia
+MAZATLAN,2847,773,356.0,46.05,63.0,234.0,31.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,171,48.03,53.95,Media-alta,Ventaja amplia
+MAZATLAN,2848,1671,920.0,55.06,278.0,540.0,67.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,262,28.48,44.94,Alta,Ventaja amplia
+MAZATLAN,2849,4077,1578.0,38.7,428.0,946.0,103.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,518,32.83,61.3,Media-baja,Ventaja amplia
+MAZATLAN,2850,2431,846.0,34.8,206.0,527.0,55.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,321,37.94,65.2,Baja,Ventaja amplia
+MAZATLAN,2851,1530,719.0,46.99,188.0,440.0,60.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,252,35.05,53.01,Media-alta,Ventaja amplia
+MAZATLAN,2852,363,170.0,46.83,54.0,92.0,5.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,38,22.35,53.17,Media-alta,Ventaja amplia
+MAZATLAN,2853,718,387.0,53.9,104.0,241.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,137,35.4,46.1,Media-alta,Ventaja amplia
+MAZATLAN,2854,613,320.0,52.2,82.0,187.0,26.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,105,32.81,47.8,Media-alta,Ventaja amplia
+MAZATLAN,2855,560,310.0,55.36,88.0,182.0,23.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,94,30.32,44.64,Alta,Ventaja amplia
+MAZATLAN,2856,478,254.0,53.14,69.0,151.0,24.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,82,32.28,46.86,Media-alta,Ventaja amplia
+MAZATLAN,2857,269,168.0,62.45,50.0,99.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,49,29.17,37.55,Alta,Ventaja amplia
+MAZATLAN,2858,234,144.0,61.54,45.0,81.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,36,25.0,38.46,Alta,Ventaja amplia
+MAZATLAN,2859,328,205.0,62.5,68.0,118.0,6.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,50,24.39,37.5,Alta,Ventaja amplia
+MAZATLAN,2860,402,216.0,53.73,79.0,113.0,18.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,34,15.74,46.27,Media-alta,Ventaja media
+MAZATLAN,2861,594,291.0,48.99,97.0,163.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,66,22.68,51.01,Media-alta,Ventaja amplia
+MAZATLAN,2862,497,261.0,52.52,75.0,146.0,24.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,71,27.2,47.48,Media-alta,Ventaja amplia
+MAZATLAN,2863,1624,872.0,53.69,415.0,354.0,62.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,61,7.0,46.31,Media-alta,Competida
+MAZATLAN,2864,437,247.0,56.52,124.0,100.0,16.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,24,9.72,43.48,Alta,Competida
+MAZATLAN,2865,378,247.0,65.34,108.0,117.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,9,3.64,34.66,Alta,Muy competida
+MAZATLAN,2866,402,240.0,59.7,86.0,130.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,44,18.33,40.3,Alta,Ventaja media
+MAZATLAN,2867,309,196.0,63.43,65.0,102.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,37,18.88,36.57,Alta,Ventaja media
+MAZATLAN,2868,512,285.0,55.66,91.0,160.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,69,24.21,44.34,Alta,Ventaja amplia
+MAZATLAN,2869,777,401.0,51.61,118.0,230.0,31.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,112,27.93,48.39,Media-alta,Ventaja amplia
+MAZATLAN,2870,714,392.0,54.9,339.0,19.0,23.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAS,PAS,316,80.61,45.1,Media-alta,Ventaja amplia
+MAZATLAN,2871,880,509.0,57.84,132.0,311.0,37.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,179,35.17,42.16,Alta,Ventaja amplia
+MAZATLAN,2872,762,403.0,52.89,101.0,248.0,39.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,147,36.48,47.11,Media-alta,Ventaja amplia
+MAZATLAN,2873,265,153.0,57.74,49.0,83.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,34,22.22,42.26,Alta,Ventaja amplia
+MAZATLAN,2874,204,118.0,57.84,35.0,61.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,26,22.03,42.16,Alta,Ventaja amplia
+MAZATLAN,2875,345,186.0,53.91,71.0,96.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,25,13.44,46.09,Media-alta,Ventaja media
+MAZATLAN,2876,349,192.0,55.01,52.0,123.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,71,36.98,44.99,Alta,Ventaja amplia
+MAZATLAN,2877,432,224.0,51.85,57.0,134.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,77,34.38,48.15,Media-alta,Ventaja amplia
+MAZATLAN,2878,317,178.0,56.15,72.0,85.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,13,7.3,43.85,Alta,Competida
+MAZATLAN,2879,2103,1163.0,55.3,451.0,591.0,79.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,140,12.04,44.7,Alta,Ventaja media
+MAZATLAN,2880,642,318.0,49.53,85.0,173.0,28.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,88,27.67,50.47,Media-alta,Ventaja amplia
+MAZATLAN,2881,432,231.0,53.47,70.0,137.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,67,29.0,46.53,Media-alta,Ventaja amplia
+MAZATLAN,2882,326,185.0,56.75,70.0,89.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,PAN,PVEM_MORENA,19,10.27,43.25,Alta,Ventaja media
+MAZATLAN,2883,339,169.0,49.85,40.0,105.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,65,38.46,50.15,Media-alta,Ventaja amplia
+MAZATLAN,2884,292,144.0,49.32,27.0,87.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,60,41.67,50.68,Media-alta,Ventaja amplia
+MAZATLAN,2885,933,409.0,43.84,94.0,251.0,24.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,157,38.39,56.16,Media-baja,Ventaja amplia
+MAZATLAN,2886,423,208.0,49.17,66.0,122.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,56,26.92,50.83,Media-alta,Ventaja amplia
+MAZATLAN,2887,1384,588.0,42.49,200.0,322.0,34.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,122,20.75,57.51,Media-baja,Ventaja amplia
+MAZATLAN,2888,999,234.0,23.42,58.0,150.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,92,39.32,76.58,Baja,Ventaja amplia
+MAZATLAN,2889,760,298.0,39.21,106.0,142.0,35.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,36,12.08,60.79,Media-baja,Ventaja media
+MAZATLAN,2890,422,207.0,49.05,51.0,142.0,4.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,91,43.96,50.95,Media-alta,Ventaja amplia
+MAZATLAN,2891,370,188.0,50.81,53.0,108.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,55,29.26,49.19,Media-alta,Ventaja amplia
+MAZATLAN,2892,483,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2893,295,171.0,57.97,64.0,85.0,17.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,21,12.28,42.03,Alta,Ventaja media
+MAZATLAN,2894,491,314.0,63.95,156.0,128.0,20.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,28,8.92,36.05,Alta,Competida
+MAZATLAN,2895,516,321.0,62.21,194.0,99.0,20.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,95,29.6,37.79,Alta,Ventaja amplia
+MAZATLAN,2896,461,319.0,69.2,218.0,79.0,13.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,139,43.57,30.8,Alta,Ventaja amplia
+MAZATLAN,2897,264,170.0,64.39,123.0,39.0,5.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,84,49.41,35.61,Alta,Ventaja amplia
+MAZATLAN,2898,357,211.0,59.1,105.0,81.0,14.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,24,11.37,40.9,Alta,Ventaja media
+MAZATLAN,2899,248,149.0,60.08,61.0,72.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,11,7.38,39.92,Alta,Competida
+MAZATLAN,2900,251,148.0,58.96,52.0,79.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,27,18.24,41.04,Alta,Ventaja media
+MAZATLAN,2901,734,396.0,53.95,144.0,207.0,28.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,63,15.91,46.05,Media-alta,Ventaja media
+MAZATLAN,2902,706,318.0,45.04,88.0,195.0,21.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,107,33.65,54.96,Media-alta,Ventaja amplia
+MAZATLAN,2903,711,339.0,47.68,87.0,208.0,21.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,121,35.69,52.32,Media-alta,Ventaja amplia
+MAZATLAN,2904,413,215.0,52.06,57.0,132.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,75,34.88,47.94,Media-alta,Ventaja amplia
+MAZATLAN,2905,564,239.0,42.38,65.0,162.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,97,40.59,57.62,Media-baja,Ventaja amplia
+MAZATLAN,2906,1385,527.0,38.05,146.0,330.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,184,34.91,61.95,Media-baja,Ventaja amplia
+MAZATLAN,2907,695,378.0,54.39,109.0,237.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,128,33.86,45.61,Media-alta,Ventaja amplia
+MAZATLAN,2908,143,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2909,673,351.0,52.15,86.0,231.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,145,41.31,47.85,Media-alta,Ventaja amplia
+MAZATLAN,2910,465,250.0,53.76,87.0,143.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,56,22.4,46.24,Media-alta,Ventaja amplia
+MAZATLAN,2911,342,187.0,54.68,53.0,125.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,72,38.5,45.32,Media-alta,Ventaja amplia
+MAZATLAN,2912,196,151.0,77.04,42.0,99.0,5.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,57,37.75,22.96,Alta,Ventaja amplia
+MAZATLAN,2913,268,160.0,59.7,87.0,49.0,18.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,38,23.75,40.3,Alta,Ventaja amplia
+MAZATLAN,2914,227,118.0,51.98,57.0,48.0,7.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,9,7.63,48.02,Media-alta,Competida
+MAZATLAN,2915,462,277.0,59.96,94.0,150.0,22.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,56,20.22,40.04,Alta,Ventaja amplia
+MAZATLAN,2916,224,140.0,62.5,50.0,74.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,24,17.14,37.5,Alta,Ventaja media
+MAZATLAN,2917,486,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2918,312,173.0,55.45,60.0,90.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,30,17.34,44.55,Alta,Ventaja media
+MAZATLAN,2919,442,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2920,281,187.0,66.55,84.0,84.0,15.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,0,0.0,33.45,Alta,Muy competida
+MAZATLAN,2921,611,317.0,51.88,101.0,168.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,67,21.14,48.12,Media-alta,Ventaja amplia
+MAZATLAN,2922,1020,555.0,54.41,173.0,322.0,35.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,149,26.85,45.59,Media-alta,Ventaja amplia
+MAZATLAN,2923,531,274.0,51.6,50.0,166.0,37.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,116,42.34,48.4,Media-alta,Ventaja amplia
+MAZATLAN,2924,554,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2925,401,210.0,52.37,46.0,123.0,21.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,77,36.67,47.63,Media-alta,Ventaja amplia
+MAZATLAN,2926,139,69.0,49.64,11.0,45.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,34,49.28,50.36,Media-alta,Ventaja amplia
+MAZATLAN,2927,528,341.0,64.58,132.0,164.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,32,9.38,35.42,Alta,Competida
+MAZATLAN,2928,275,158.0,57.45,53.0,80.0,11.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,27,17.09,42.55,Alta,Ventaja media
+MAZATLAN,2929,312,202.0,64.74,79.0,101.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,22,10.89,35.26,Alta,Ventaja media
+MAZATLAN,2930,388,223.0,57.47,66.0,133.0,18.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,67,30.04,42.53,Alta,Ventaja amplia
+MAZATLAN,2931,245,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2932,199,121.0,60.8,46.0,68.0,4.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,22,18.18,39.2,Alta,Ventaja media
+MAZATLAN,2933,468,268.0,57.26,92.0,145.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,53,19.78,42.74,Alta,Ventaja media
+MAZATLAN,2934,248,143.0,57.66,47.0,76.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,29,20.28,42.34,Alta,Ventaja amplia
+MAZATLAN,2935,380,192.0,50.53,39.0,133.0,15.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,94,48.96,49.47,Media-alta,Ventaja amplia
+MAZATLAN,2936,314,174.0,55.41,54.0,95.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,41,23.56,44.59,Alta,Ventaja amplia
+MAZATLAN,2937,429,226.0,52.68,65.0,139.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,74,32.74,47.32,Media-alta,Ventaja amplia
+MAZATLAN,2938,540,292.0,54.07,100.0,167.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,67,22.95,45.93,Media-alta,Ventaja amplia
+MAZATLAN,2939,645,359.0,55.66,93.0,228.0,21.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,135,37.6,44.34,Alta,Ventaja amplia
+MAZATLAN,2940,404,236.0,58.42,58.0,158.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,100,42.37,41.58,Alta,Ventaja amplia
+MAZATLAN,2941,307,169.0,55.05,49.0,106.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,57,33.73,44.95,Alta,Ventaja amplia
+MAZATLAN,2942,437,263.0,60.18,76.0,153.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,77,29.28,39.82,Alta,Ventaja amplia
+MAZATLAN,2943,210,106.0,50.48,34.0,59.0,6.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,25,23.58,49.52,Media-alta,Ventaja amplia
+MAZATLAN,2944,380,216.0,56.84,86.0,115.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,29,13.43,43.16,Alta,Ventaja media
+MAZATLAN,2945,121,72.0,59.5,28.0,38.0,5.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,10,13.89,40.5,Alta,Ventaja media
+MAZATLAN,2946,220,118.0,53.64,42.0,65.0,7.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,23,19.49,46.36,Media-alta,Ventaja media
+MAZATLAN,2947,288,176.0,61.11,53.0,99.0,12.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,46,26.14,38.89,Alta,Ventaja amplia
+MAZATLAN,2948,4308,1947.0,45.19,563.0,1146.0,141.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,583,29.94,54.81,Media-alta,Ventaja amplia
+MAZATLAN,2949,480,224.0,46.67,55.0,131.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,76,33.93,53.33,Media-alta,Ventaja amplia
+MAZATLAN,2950,499,220.0,44.09,51.0,124.0,24.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,73,33.18,55.91,Media-baja,Ventaja amplia
+MAZATLAN,2951,1707,747.0,43.76,216.0,445.0,57.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,229,30.66,56.24,Media-baja,Ventaja amplia
+MAZATLAN,2955,348,101.0,29.02,51.0,28.0,7.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,23,22.77,70.98,Baja,Ventaja amplia
+MAZATLAN,2956,529,252.0,47.64,123.0,94.0,21.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,29,11.51,52.36,Media-alta,Ventaja media
+MAZATLAN,2958,304,185.0,60.86,93.0,71.0,10.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,22,11.89,39.14,Alta,Ventaja media
+MAZATLAN,2959,186,105.0,56.45,52.0,39.0,7.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,13,12.38,43.55,Alta,Ventaja media
+MAZATLAN,2960,184,123.0,66.85,45.0,63.0,8.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,18,14.63,33.15,Alta,Ventaja media
+MAZATLAN,2961,831,478.0,57.52,298.0,145.0,14.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,153,32.01,42.48,Alta,Ventaja amplia
+MAZATLAN,2962,326,179.0,54.91,121.0,51.0,7.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,70,39.11,45.09,Media-alta,Ventaja amplia
+MAZATLAN,2963,359,202.0,56.27,104.0,83.0,12.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,21,10.4,43.73,Alta,Ventaja media
+MAZATLAN,2964,318,177.0,55.66,93.0,60.0,12.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,33,18.64,44.34,Alta,Ventaja media
+MAZATLAN,2965,179,89.0,49.72,40.0,44.0,4.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,4,4.49,50.28,Media-alta,Muy competida
+MAZATLAN,2966,446,251.0,56.28,128.0,97.0,5.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,31,12.35,43.72,Alta,Ventaja media
+MAZATLAN,2967,444,247.0,55.63,112.0,108.0,16.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,4,1.62,44.37,Alta,Muy competida
+MAZATLAN,2968,121,72.0,59.5,31.0,34.0,6.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,3,4.17,40.5,Alta,Muy competida
+MAZATLAN,2969,145,92.0,63.45,42.0,41.0,5.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,1,1.09,36.55,Alta,Muy competida
+MAZATLAN,2970,191,90.0,47.12,59.0,26.0,2.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PRI,PRI,33,36.67,52.88,Media-alta,Ventaja amplia
+MAZATLAN,2971,204,143.0,70.1,75.0,49.0,12.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,26,18.18,29.9,Alta,Ventaja media
+MAZATLAN,2973,350,186.0,53.14,88.0,74.0,11.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,14,7.53,46.86,Media-alta,Competida
+MAZATLAN,2974,809,442.0,54.64,246.0,153.0,16.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,93,21.04,45.36,Media-alta,Ventaja amplia
+MAZATLAN,2975,619,303.0,48.95,129.0,148.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,19,6.27,51.05,Media-alta,Competida
+MAZATLAN,2976,347,232.0,66.86,147.0,72.0,6.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,75,32.33,33.14,Alta,Ventaja amplia
+MAZATLAN,2977,275,173.0,62.91,116.0,41.0,6.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAS,PAS,75,43.35,37.09,Alta,Ventaja amplia
+MAZATLAN,2978,170,101.0,59.41,44.0,46.0,4.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,2,1.98,40.59,Alta,Muy competida
+MAZATLAN,2979,714,351.0,49.16,121.0,195.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,74,21.08,50.84,Media-alta,Ventaja amplia
+MAZATLAN,2982,190,103.0,54.21,46.0,51.0,2.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,5,4.85,45.79,Media-alta,Muy competida
+MAZATLAN,2983,412,276.0,66.99,175.0,75.0,14.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,100,36.23,33.01,Alta,Ventaja amplia
+MAZATLAN,2984,713,449.0,62.97,276.0,143.0,17.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,133,29.62,37.03,Alta,Ventaja amplia
+MAZATLAN,2985,342,224.0,65.5,150.0,51.0,7.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAS,PAS,99,44.2,34.5,Alta,Ventaja amplia
+MAZATLAN,2987,1051,512.0,48.72,161.0,289.0,43.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,128,25.0,51.28,Media-alta,Ventaja amplia
+MAZATLAN,2989,2389,1013.0,42.4,304.0,601.0,77.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,297,29.32,57.6,Media-baja,Ventaja amplia
+MAZATLAN,2990,525,257.0,48.95,78.0,150.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,72,28.02,51.05,Media-alta,Ventaja amplia
+MAZATLAN,2991,439,0.0,0.0,0.0,0.0,0.0,Empate,Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,0,,100.0,Baja,nan
+MAZATLAN,2992,264,187.0,70.83,82.0,80.0,3.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,2,1.07,29.17,Alta,Muy competida
+MAZATLAN,2993,587,377.0,64.22,165.0,163.0,33.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,2,0.53,35.78,Alta,Muy competida
+MAZATLAN,2994,256,135.0,52.73,44.0,71.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,27,20.0,47.27,Media-alta,Ventaja media
+MAZATLAN,2996,1122,514.0,45.81,138.0,302.0,37.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,164,31.91,54.19,Media-alta,Ventaja amplia
+MAZATLAN,3790,1559,639.0,40.99,190.0,366.0,61.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,176,27.54,59.01,Media-baja,Ventaja amplia
+MAZATLAN,3791,1488,704.0,47.31,234.0,405.0,41.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,171,24.29,52.69,Media-alta,Ventaja amplia
+MAZATLAN,3792,1359,576.0,42.38,155.0,354.0,38.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,199,34.55,57.62,Media-baja,Ventaja amplia
+MAZATLAN,3793,1500,585.0,39.0,174.0,337.0,43.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,163,27.86,61.0,Media-baja,Ventaja amplia
+MAZATLAN,3794,770,400.0,51.95,107.0,234.0,44.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,127,31.75,48.05,Media-alta,Ventaja amplia
+MAZATLAN,3795,1473,596.0,40.46,166.0,357.0,45.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,191,32.05,59.54,Media-baja,Ventaja amplia
+MAZATLAN,3796,949,436.0,45.94,117.0,251.0,37.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,134,30.73,54.06,Media-alta,Ventaja amplia
+MAZATLAN,3797,1145,540.0,47.16,152.0,314.0,50.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,162,30.0,52.84,Media-alta,Ventaja amplia
+MAZATLAN,3798,558,288.0,51.61,68.0,181.0,23.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,113,39.24,48.39,Media-alta,Ventaja amplia
+MAZATLAN,3799,1188,652.0,54.88,197.0,397.0,42.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,200,30.67,45.12,Media-alta,Ventaja amplia
+MAZATLAN,3800,848,433.0,51.06,120.0,246.0,45.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,126,29.1,48.94,Media-alta,Ventaja amplia
+MAZATLAN,3801,1321,744.0,56.32,248.0,412.0,65.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,164,22.04,43.68,Alta,Ventaja amplia
+MAZATLAN,3802,768,386.0,50.26,132.0,214.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,82,21.24,49.74,Media-alta,Ventaja amplia
+MAZATLAN,3803,811,450.0,55.49,174.0,219.0,40.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,45,10.0,44.51,Alta,Competida
+MAZATLAN,3804,1263,664.0,52.57,184.0,383.0,75.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,199,29.97,47.43,Media-alta,Ventaja amplia
+MAZATLAN,3805,1021,470.0,46.03,137.0,266.0,46.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,129,27.45,53.97,Media-alta,Ventaja amplia
+MAZATLAN,3806,722,415.0,57.48,132.0,237.0,35.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,105,25.3,42.52,Alta,Ventaja amplia
+MAZATLAN,3807,451,266.0,58.98,81.0,151.0,28.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,70,26.32,41.02,Alta,Ventaja amplia
+MAZATLAN,3808,661,391.0,59.15,117.0,229.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,112,28.64,40.85,Alta,Ventaja amplia
+MAZATLAN,3809,775,462.0,59.61,168.0,247.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,79,17.1,40.39,Alta,Ventaja media
+MAZATLAN,3810,916,502.0,54.8,192.0,264.0,31.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,72,14.34,45.2,Media-alta,Ventaja media
+MAZATLAN,3811,745,433.0,58.12,174.0,202.0,48.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,28,6.47,41.88,Alta,Competida
+MAZATLAN,3812,893,478.0,53.53,194.0,230.0,50.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,36,7.53,46.47,Media-alta,Competida
+MAZATLAN,3813,809,502.0,62.05,165.0,289.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,124,24.7,37.95,Alta,Ventaja amplia
+MAZATLAN,3814,591,363.0,61.42,140.0,178.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,38,10.47,38.58,Alta,Ventaja media
+MAZATLAN,3815,810,494.0,60.99,171.0,260.0,48.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,89,18.02,39.01,Alta,Ventaja media
+MAZATLAN,3816,1358,621.0,45.73,159.0,387.0,37.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,228,36.71,54.27,Media-alta,Ventaja amplia
+MAZATLAN,3817,1429,784.0,54.86,218.0,480.0,59.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,262,33.42,45.14,Media-alta,Ventaja amplia
+MAZATLAN,3818,1112,554.0,49.82,146.0,336.0,49.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,190,34.3,50.18,Media-alta,Ventaja amplia
+MAZATLAN,3819,843,454.0,53.86,159.0,248.0,33.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,89,19.6,46.14,Media-alta,Ventaja media
+MAZATLAN,3820,1292,659.0,51.01,193.0,380.0,56.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,187,28.38,48.99,Media-alta,Ventaja amplia
+MAZATLAN,3821,1654,830.0,50.18,255.0,489.0,58.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,234,28.19,49.82,Media-alta,Ventaja amplia
+MAZATLAN,3822,565,299.0,52.92,130.0,149.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,19,6.35,47.08,Media-alta,Competida
+MAZATLAN,3823,1285,732.0,56.96,242.0,406.0,54.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,164,22.4,43.04,Alta,Ventaja amplia
+MAZATLAN,3824,728,326.0,44.78,91.0,213.0,16.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,122,37.42,55.22,Media-baja,Ventaja amplia
+MAZATLAN,3825,581,311.0,53.53,104.0,165.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,61,19.61,46.47,Media-alta,Ventaja media
+MAZATLAN,3826,1075,592.0,55.07,182.0,341.0,51.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,159,26.86,44.93,Alta,Ventaja amplia
+MAZATLAN,3827,887,476.0,53.66,157.0,259.0,43.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,102,21.43,46.34,Media-alta,Ventaja amplia
+MAZATLAN,3828,1379,765.0,55.47,266.0,398.0,78.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,132,17.25,44.53,Alta,Ventaja media
+MAZATLAN,3829,1235,705.0,57.09,203.0,430.0,54.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,227,32.2,42.91,Alta,Ventaja amplia
+MAZATLAN,3830,1398,769.0,55.01,278.0,403.0,63.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,125,16.25,44.99,Alta,Ventaja media
+MAZATLAN,3831,1016,591.0,58.17,210.0,288.0,63.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,78,13.2,41.83,Alta,Ventaja media
+MAZATLAN,3832,674,304.0,45.1,73.0,190.0,20.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,117,38.49,54.9,Media-alta,Ventaja amplia
+MAZATLAN,3833,636,342.0,53.77,64.0,236.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,172,50.29,46.23,Media-alta,Ventaja amplia
+MAZATLAN,3834,952,502.0,52.73,173.0,273.0,43.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,100,19.92,47.27,Media-alta,Ventaja media
+MAZATLAN,3835,507,252.0,49.7,48.0,168.0,22.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,120,47.62,50.3,Media-alta,Ventaja amplia
+MAZATLAN,3836,703,365.0,51.92,82.0,238.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,156,42.74,48.08,Media-alta,Ventaja amplia
+MAZATLAN,3837,432,186.0,43.06,46.0,120.0,14.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,74,39.78,56.94,Media-baja,Ventaja amplia
+MAZATLAN,3890,124,64.0,51.61,19.0,34.0,9.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,15,23.44,48.39,Media-alta,Ventaja amplia
+MAZATLAN,3891,137,64.0,46.72,20.0,37.0,4.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,17,26.56,53.28,Media-alta,Ventaja amplia
+MAZATLAN,3911,2108,1282.0,60.82,504.0,572.0,177.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,68,5.3,39.18,Alta,Competida
+MAZATLAN,3912,1399,747.0,53.4,365.0,299.0,61.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,66,8.84,46.6,Media-alta,Competida
+MAZATLAN,3913,2203,1347.0,61.14,547.0,638.0,134.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,91,6.76,38.86,Alta,Competida
+MAZATLAN,3914,1827,1028.0,56.27,363.0,555.0,82.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,192,18.68,43.73,Alta,Ventaja media
+MAZATLAN,3923,1466,580.0,39.56,170.0,342.0,44.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,172,29.66,60.44,Media-baja,Ventaja amplia
+MAZATLAN,3924,1472,604.0,41.03,158.0,368.0,55.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,210,34.77,58.97,Media-baja,Ventaja amplia
+MAZATLAN,3925,505,231.0,45.74,63.0,141.0,18.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,78,33.77,54.26,Media-alta,Ventaja amplia
+MAZATLAN,3926,443,211.0,47.63,52.0,133.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,81,38.39,52.37,Media-alta,Ventaja amplia
+MAZATLAN,3927,3170,884.0,27.89,262.0,530.0,68.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,268,30.32,72.11,Baja,Ventaja amplia
+MAZATLAN,3928,682,311.0,45.6,79.0,195.0,28.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,116,37.3,54.4,Media-alta,Ventaja amplia
+MAZATLAN,3929,1084,437.0,40.31,124.0,259.0,37.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,135,30.89,59.69,Media-baja,Ventaja amplia
+MAZATLAN,3930,546,275.0,50.37,81.0,171.0,13.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,90,32.73,49.63,Media-alta,Ventaja amplia
+MAZATLAN,3931,582,246.0,42.27,69.0,137.0,32.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,68,27.64,57.73,Media-baja,Ventaja amplia
+MAZATLAN,3932,1859,524.0,28.19,134.0,327.0,42.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,193,36.83,71.81,Baja,Ventaja amplia
+MAZATLAN,3933,2744,778.0,28.35,237.0,436.0,58.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,199,25.58,71.65,Baja,Ventaja amplia
+MAZATLAN,3949,680,308.0,45.29,63.0,216.0,19.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,153,49.68,54.71,Media-alta,Ventaja amplia
+MAZATLAN,3950,1287,784.0,60.92,421.0,298.0,56.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,123,15.69,39.08,Alta,Ventaja media
+MAZATLAN,3951,1574,925.0,58.77,450.0,373.0,76.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,77,8.32,41.23,Alta,Competida
+MAZATLAN,3952,474,181.0,38.19,66.0,97.0,10.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,31,17.13,61.81,Media-baja,Ventaja media
+MAZATLAN,3953,333,200.0,60.06,96.0,80.0,19.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,16,8.0,39.94,Alta,Competida
+MAZATLAN,3954,635,307.0,48.35,101.0,177.0,23.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,76,24.76,51.65,Media-alta,Ventaja amplia
+MAZATLAN,3955,512,308.0,60.16,125.0,146.0,29.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,21,6.82,39.84,Alta,Competida
+MAZATLAN,3956,1326,805.0,60.71,378.0,366.0,47.0,No Fuerza / Morena y otros,Fuerza y Corazón (PAN-PRI-PRD-PAS),MORENA,MORENA,12,1.49,39.29,Alta,Muy competida
+MAZATLAN,3957,976,590.0,60.45,366.0,181.0,37.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,185,31.36,39.55,Alta,Ventaja amplia
+MAZATLAN,3958,589,363.0,61.63,221.0,115.0,19.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,106,29.2,38.37,Alta,Ventaja amplia
+MAZATLAN,3959,1665,1072.0,64.38,589.0,377.0,89.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,212,19.78,35.62,Alta,Ventaja media
+MAZATLAN,3960,727,341.0,46.91,106.0,190.0,34.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,84,24.63,53.09,Media-alta,Ventaja amplia
+MAZATLAN,3961,763,461.0,60.42,262.0,161.0,24.0,Fuerza y Corazón (PAN-PRI-PRD-PAS),Fuerza y Corazón (PAN-PRI-PRD-PAS),PAN,PAN,101,21.91,39.58,Alta,Ventaja amplia
+MAZATLAN,3962,2123,762.0,35.89,229.0,443.0,49.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,214,28.08,64.11,Media-baja,Ventaja amplia
+MAZATLAN,3963,2061,901.0,43.72,264.0,510.0,82.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,246,27.3,56.28,Media-baja,Ventaja amplia
+MAZATLAN,3964,2137,989.0,46.28,310.0,571.0,77.0,No Fuerza / Morena y otros,Morena-PVEM,MORENA,MORENA,261,26.39,53.72,Media-alta,Ventaja amplia
